@@ -1,0 +1,1927 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-07T12:00:16.844Z",
+  "sourceUrl": "https://toolkitty.pages.dev/js/registry.js",
+  "sourceSha256": "e8dca6781b834849743a28cb71dd6d7a501ad0ec66108c1a0142e98e23924ddb",
+  "total": 151,
+  "counts": {
+    "text": 17,
+    "image": 23,
+    "pdf": 15,
+    "media": 15,
+    "files": 4,
+    "calc": 15,
+    "convert": 6,
+    "time": 9,
+    "security": 11,
+    "color": 7,
+    "dev": 21,
+    "data": 8
+  },
+  "categories": [
+    {
+      "id": "text",
+      "name": "Text",
+      "icon": "type"
+    },
+    {
+      "id": "image",
+      "name": "Images",
+      "icon": "image"
+    },
+    {
+      "id": "pdf",
+      "name": "PDF",
+      "icon": "file"
+    },
+    {
+      "id": "media",
+      "name": "Audio and video",
+      "icon": "music"
+    },
+    {
+      "id": "files",
+      "name": "Files",
+      "icon": "folder"
+    },
+    {
+      "id": "calc",
+      "name": "Calculators",
+      "icon": "percent"
+    },
+    {
+      "id": "convert",
+      "name": "Converters",
+      "icon": "sliders"
+    },
+    {
+      "id": "time",
+      "name": "Time and focus",
+      "icon": "clock"
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "icon": "lock"
+    },
+    {
+      "id": "color",
+      "name": "Colour and CSS",
+      "icon": "layers"
+    },
+    {
+      "id": "dev",
+      "name": "Developer",
+      "icon": "code"
+    },
+    {
+      "id": "data",
+      "name": "Data formats",
+      "icon": "list"
+    }
+  ],
+  "tools": [
+    {
+      "id": "word-counter",
+      "category": "text",
+      "name": "Word counter",
+      "description": "Words, characters, sentences, paragraphs, reading and speaking time, and the words you use most.",
+      "keywords": "count characters letters length keyword density",
+      "file": "text/word-counter.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "case-converter",
+      "category": "text",
+      "name": "Case converter",
+      "description": "UPPER, lower, Title, Sentence, camelCase, snake_case, kebab-case and nine more, in one click.",
+      "keywords": "uppercase lowercase title capitalize camel snake kebab pascal",
+      "file": "text/case-converter.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "text-diff",
+      "category": "text",
+      "name": "Text compare",
+      "description": "Two versions side by side. Differences by line, word or character, with counts.",
+      "keywords": "diff difference compare changes",
+      "file": "text/text-diff.js",
+      "libraries": [
+        "diff.min.js"
+      ],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "find-replace",
+      "category": "text",
+      "name": "Find and replace",
+      "description": "Plain text or regex, case and whole-word options, live count, replace one or all.",
+      "keywords": "search substitute regex replace all",
+      "file": "text/find-replace.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "line-tools",
+      "category": "text",
+      "name": "Sort and clean lines",
+      "description": "Sort, reverse, shuffle, dedupe, trim, number, filter and wrap lines of text.",
+      "keywords": "sort lines unique duplicate remove empty shuffle prefix suffix",
+      "file": "text/line-tools.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "text-cleaner",
+      "category": "text",
+      "name": "Text cleaner",
+      "description": "Fix double spaces, broken line breaks, smart quotes, accents, hidden characters and stray HTML.",
+      "keywords": "clean whitespace strip html remove accents invisible zero width",
+      "file": "text/text-cleaner.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "markdown-editor",
+      "category": "text",
+      "name": "Markdown editor",
+      "description": "Write Markdown with a live preview. Copy or save as HTML or .md.",
+      "keywords": "md preview html convert",
+      "file": "text/markdown-editor.js",
+      "libraries": [
+        "marked.min.js",
+        "purify.min.js"
+      ],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "dummy-text",
+      "category": "text",
+      "name": "Filler text",
+      "description": "Paragraphs, sentences, words or list items of filler text for layouts and tests.",
+      "keywords": "lorem ipsum placeholder generator dummy",
+      "file": "text/dummy-text.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "read-aloud",
+      "category": "text",
+      "name": "Read aloud",
+      "description": "Hear any text in the voices installed on this device. Speed, pitch and voice choice.",
+      "keywords": "text to speech tts speak voice",
+      "file": "text/read-aloud.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "readability",
+      "category": "text",
+      "name": "Readability score",
+      "description": "Flesch reading ease, grade level, and the sentences that are hardest to read.",
+      "keywords": "flesch kincaid grade level writing",
+      "file": "text/readability.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "morse-code",
+      "category": "text",
+      "name": "Morse and NATO",
+      "description": "Translate text to Morse and back, play it as sound, or spell it in the NATO alphabet.",
+      "keywords": "morse code nato phonetic alphabet spell",
+      "file": "text/morse-code.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "unicode-styles",
+      "category": "text",
+      "name": "Fancy text styles",
+      "description": "Bold, italic, script, monospace, circled, upside down and more Unicode letters to paste anywhere.",
+      "keywords": "unicode bold italic font generator upside down strikethrough",
+      "file": "text/unicode-styles.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "slug",
+      "category": "text",
+      "name": "Slug maker",
+      "description": "Turn titles into clean URL slugs. Separator, case, length and accent options.",
+      "keywords": "url slug permalink seo",
+      "file": "text/slug.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "escape",
+      "category": "text",
+      "name": "Escape and unescape",
+      "description": "JSON, JavaScript, HTML entities, URL, CSV, SQL, regex and Unicode escapes, both ways.",
+      "keywords": "escape unescape html entities backslash encode",
+      "file": "text/escape.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "text-splitter",
+      "category": "text",
+      "name": "Text splitter",
+      "description": "Cut long text into chunks by characters, words, sentences or lines, numbered if you like.",
+      "keywords": "split chunk thread limit characters",
+      "file": "text/text-splitter.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "list-compare",
+      "category": "text",
+      "name": "List compare",
+      "description": "Two lists in, see what is in both, only in one, or in either.",
+      "keywords": "compare lists intersection difference union",
+      "file": "text/list-compare.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "json-formatter",
+      "category": "dev",
+      "name": "JSON formatter",
+      "description": "Format, minify and validate JSON with exact error positions, key sorting and a tree view.",
+      "keywords": "json pretty print validate lint minify beautify tree",
+      "file": "dev/json-formatter.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "base64",
+      "category": "dev",
+      "name": "Base64",
+      "description": "Encode and decode text or files, standard or URL-safe.",
+      "keywords": "base64 encode decode atob btoa",
+      "file": "dev/base64.js",
+      "libraries": [],
+      "accepts": [
+        "text",
+        "*/*"
+      ]
+    },
+    {
+      "id": "word-to-text",
+      "category": "text",
+      "name": "Word to text",
+      "description": "Pull clean text, HTML or Markdown out of a .docx file.",
+      "keywords": "word docx document convert text html markdown",
+      "file": "text/word-to-text.js",
+      "libraries": [
+        "purify.min.js"
+      ],
+      "accepts": [
+        ".docx",
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      ]
+    },
+    {
+      "id": "url-tools",
+      "category": "dev",
+      "name": "URL encoder and parser",
+      "description": "Encode or decode, split a URL into its parts and query parameters, edit and rebuild it.",
+      "keywords": "url encode decode percent query string parameters parse",
+      "file": "dev/url-tools.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "jwt",
+      "category": "dev",
+      "name": "JWT decoder",
+      "description": "Read a token header and payload, see expiry in plain words, and check an HMAC signature.",
+      "keywords": "jwt json web token decode verify",
+      "file": "dev/jwt.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "hash",
+      "category": "dev",
+      "name": "Hash generator",
+      "description": "MD5, SHA-1, SHA-256, SHA-384, SHA-512 and HMAC of text or files. Compare checksums.",
+      "keywords": "md5 sha1 sha256 sha512 checksum hmac digest",
+      "file": "dev/hash.js",
+      "libraries": [
+        "spark-md5.min.js"
+      ],
+      "accepts": [
+        "text",
+        "*/*"
+      ]
+    },
+    {
+      "id": "uuid",
+      "category": "dev",
+      "name": "UUID generator",
+      "description": "Version 4 and 7 UUIDs in bulk, with formats, plus a checker that reads any UUID.",
+      "keywords": "uuid guid unique id v4 v7 nanoid",
+      "file": "dev/uuid.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "regex",
+      "category": "dev",
+      "name": "Regex tester",
+      "description": "Live match highlighting, groups, flags, replace preview and a pattern library.",
+      "keywords": "regular expression regexp test match",
+      "file": "dev/regex.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "timestamp",
+      "category": "dev",
+      "name": "Timestamp converter",
+      "description": "Unix seconds or milliseconds to dates and back, in any time zone and format.",
+      "keywords": "unix epoch time date iso convert",
+      "file": "dev/timestamp.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "cron",
+      "category": "dev",
+      "name": "Cron explainer",
+      "description": "Read a cron expression in plain words and see its next run times.",
+      "keywords": "cron crontab schedule expression",
+      "file": "dev/cron.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "number-base",
+      "category": "dev",
+      "name": "Number base converter",
+      "description": "Binary, octal, decimal, hex or any base from 2 to 36, with a bit view. Big numbers welcome.",
+      "keywords": "binary hex octal decimal radix convert bits",
+      "file": "dev/number-base.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "code-format",
+      "category": "dev",
+      "name": "Code formatter",
+      "description": "Beautify or minify HTML, CSS and JavaScript with indent and wrap options.",
+      "keywords": "beautify prettify minify html css javascript js",
+      "file": "dev/code-format.js",
+      "libraries": [
+        "beautify.js",
+        "beautify-css.js",
+        "beautify-html.js"
+      ],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "sql-format",
+      "category": "dev",
+      "name": "SQL formatter",
+      "description": "Format SQL for many dialects with keyword case and indent options.",
+      "keywords": "sql format beautify query postgres mysql",
+      "file": "dev/sql-format.js",
+      "libraries": [
+        "sql-formatter.min.js"
+      ],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "html-playground",
+      "category": "dev",
+      "name": "HTML playground",
+      "description": "HTML, CSS and JavaScript with a live preview in a sealed frame.",
+      "keywords": "html css js codepen preview sandbox",
+      "file": "dev/html-playground.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "chmod",
+      "category": "dev",
+      "name": "Chmod calculator",
+      "description": "Unix permissions as checkboxes, numbers and rwx text, all in sync.",
+      "keywords": "chmod permissions unix linux rwx octal",
+      "file": "dev/chmod.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "http-status",
+      "category": "dev",
+      "name": "HTTP status codes",
+      "description": "Every status code with what it means and when to use it. Searchable.",
+      "keywords": "http status code 404 500 reference",
+      "file": "dev/http-status.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "key-codes",
+      "category": "dev",
+      "name": "Keyboard event viewer",
+      "description": "Press any key to see its key, code, location and modifiers.",
+      "keywords": "keycode keyboard event key code javascript",
+      "file": "dev/key-codes.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "browser-info",
+      "category": "dev",
+      "name": "Your browser",
+      "description": "What this browser reports about itself: screen, language, features. Read here, sent nowhere.",
+      "keywords": "user agent browser screen device info",
+      "file": "dev/browser-info.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "test-data",
+      "category": "dev",
+      "name": "Test data generator",
+      "description": "Rows of made-up names, emails, dates and numbers as JSON, CSV or SQL for testing.",
+      "keywords": "fake mock data generator json csv sql",
+      "file": "dev/test-data.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "diagrams",
+      "category": "dev",
+      "name": "Diagrams from text",
+      "description": "Write flowcharts, sequence diagrams and more as text and see them drawn. Save as SVG or PNG.",
+      "keywords": "mermaid diagram flowchart sequence chart text",
+      "file": "dev/diagrams.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "curl-to-code",
+      "category": "dev",
+      "name": "cURL to code",
+      "description": "Turn a curl command into fetch, Python, Node, Go or PHP code.",
+      "keywords": "curl convert code fetch python requests",
+      "file": "dev/curl-to-code.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "json-diff",
+      "category": "dev",
+      "name": "JSON compare",
+      "description": "Compare two JSON documents by meaning: added, removed and changed values, whatever the key order.",
+      "keywords": "json diff compare difference",
+      "file": "dev/json-diff.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "json-csv",
+      "category": "data",
+      "name": "JSON and CSV",
+      "description": "Convert JSON to CSV and CSV to JSON, with delimiter, header and nesting options.",
+      "keywords": "json csv convert table spreadsheet",
+      "file": "data/json-csv.js",
+      "libraries": [
+        "papaparse.min.js"
+      ],
+      "accepts": [
+        "text",
+        "text/csv",
+        "application/json"
+      ]
+    },
+    {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML and JSON",
+      "description": "Convert YAML to JSON and back, with validation.",
+      "keywords": "yaml yml json convert",
+      "file": "data/yaml-json.js",
+      "libraries": [
+        "js-yaml.min.js"
+      ],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "xml-tools",
+      "category": "data",
+      "name": "XML formatter",
+      "description": "Format, minify and validate XML, or turn it into JSON.",
+      "keywords": "xml format pretty json convert",
+      "file": "data/xml-tools.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "csv-viewer",
+      "category": "data",
+      "name": "CSV viewer",
+      "description": "Open a CSV as a table. Sort, filter, see column stats, and export what you keep.",
+      "keywords": "csv table viewer spreadsheet excel open",
+      "file": "data/csv-viewer.js",
+      "libraries": [
+        "papaparse.min.js"
+      ],
+      "accepts": [
+        "text/csv",
+        "text"
+      ]
+    },
+    {
+      "id": "json-to-types",
+      "category": "data",
+      "name": "JSON to types",
+      "description": "Turn a JSON sample into TypeScript interfaces, Go structs, Python dataclasses or a JSON Schema.",
+      "keywords": "typescript interface go struct schema types generate",
+      "file": "data/json-to-types.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "markdown-table",
+      "category": "data",
+      "name": "Markdown table maker",
+      "description": "Edit a grid or paste CSV and get a Markdown, HTML or ASCII table.",
+      "keywords": "markdown table generator ascii html",
+      "file": "data/markdown-table.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "csv-to-sql",
+      "category": "data",
+      "name": "CSV to SQL",
+      "description": "Turn CSV rows into CREATE TABLE and INSERT statements.",
+      "keywords": "csv sql insert create table",
+      "file": "data/csv-to-sql.js",
+      "libraries": [
+        "papaparse.min.js"
+      ],
+      "accepts": [
+        "text/csv",
+        "text"
+      ]
+    },
+    {
+      "id": "excel-viewer",
+      "category": "data",
+      "name": "Excel viewer",
+      "description": "Open .xlsx, .xls and .ods files, browse every sheet, and export as CSV or JSON.",
+      "keywords": "excel xlsx xls ods spreadsheet sheet open convert csv",
+      "file": "data/excel-viewer.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        ".xlsx",
+        ".xls",
+        ".ods",
+        ".csv",
+        "text/csv",
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "application/vnd.ms-excel",
+        "application/vnd.oasis.opendocument.spreadsheet"
+      ]
+    },
+    {
+      "id": "image-compress",
+      "category": "image",
+      "name": "Compress and convert images",
+      "description": "JPEG, WebP or PNG at the quality and size you choose. Many files at once, saved as a zip.",
+      "keywords": "compress reduce size convert webp jpg png optimize batch",
+      "file": "image/image-compress.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "image-resize",
+      "category": "image",
+      "name": "Resize and crop",
+      "description": "Exact pixels or percent, aspect presets for social posts, and a crop box you drag.",
+      "keywords": "resize crop scale dimensions instagram aspect",
+      "file": "image/image-resize.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "image-adjust",
+      "category": "image",
+      "name": "Rotate, flip and adjust",
+      "description": "Rotate, mirror, brightness, contrast, saturation, warmth, blur and filters.",
+      "keywords": "rotate flip filter brightness contrast grayscale sepia edit photo",
+      "file": "image/image-adjust.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "redact-image",
+      "category": "image",
+      "name": "Hide parts of an image",
+      "description": "Draw boxes to blur, pixelate or black out faces, names and numbers before you share.",
+      "keywords": "redact blur pixelate censor hide privacy",
+      "file": "image/redact-image.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "exif",
+      "category": "image",
+      "name": "Photo metadata",
+      "description": "See camera, date and GPS location hidden in a photo, then save a clean copy.",
+      "keywords": "exif metadata gps location remove strip camera",
+      "file": "image/exif.js",
+      "libraries": [
+        "exifr.min.js",
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "image-colors",
+      "category": "image",
+      "name": "Colours from an image",
+      "description": "The main colours in a picture, plus a picker for any pixel.",
+      "keywords": "palette extract color picker eyedropper image",
+      "file": "image/image-colors.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "image-base64",
+      "category": "image",
+      "name": "Image to data URI",
+      "description": "Turn an image into a Base64 data URI or CSS, or a data URI back into a file.",
+      "keywords": "base64 data uri image embed css",
+      "file": "image/image-base64.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "favicon",
+      "category": "image",
+      "name": "Favicon maker",
+      "description": "From an image or a letter: every icon size, a real .ico file and the HTML tags.",
+      "keywords": "favicon ico icon apple touch generator",
+      "file": "image/favicon.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "svg-to-png",
+      "category": "image",
+      "name": "SVG to PNG",
+      "description": "Render SVG at any size, with or without a background, as PNG, JPEG or WebP.",
+      "keywords": "svg png convert rasterize export",
+      "file": "image/svg-to-png.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/svg+xml",
+        "text"
+      ]
+    },
+    {
+      "id": "watermark",
+      "category": "image",
+      "name": "Watermark images",
+      "description": "Text or logo marks, placed, tiled or rotated, on one image or many.",
+      "keywords": "watermark logo copyright stamp batch",
+      "file": "image/watermark.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "image-combine",
+      "category": "image",
+      "name": "Combine images",
+      "description": "Put images side by side, stacked or in a grid, with spacing and background.",
+      "keywords": "collage merge join stitch combine images grid",
+      "file": "image/image-combine.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "placeholder-image",
+      "category": "image",
+      "name": "Placeholder image",
+      "description": "Sized images with a label, for mockups and tests.",
+      "keywords": "placeholder dummy image size",
+      "file": "image/placeholder-image.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": []
+    },
+    {
+      "id": "ascii-art",
+      "category": "image",
+      "name": "Image to ASCII",
+      "description": "Turn a picture into text art. Width, character set and inversion.",
+      "keywords": "ascii art text image",
+      "file": "image/ascii-art.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "image-to-text",
+      "category": "image",
+      "name": "Image to text",
+      "description": "Read the text in photos, scans and screenshots, in several languages. Works offline.",
+      "keywords": "ocr text recognition scan read text from image",
+      "file": "image/image-to-text.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "passport-photo",
+      "category": "image",
+      "name": "Passport and ID photo",
+      "description": "Crop to the official size for your country, whiten the background and print a sheet of copies.",
+      "keywords": "passport photo id visa 2x2 35x45 biometric print sheet driving licence",
+      "file": "image/passport-photo.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "form-photo",
+      "category": "image",
+      "name": "Photo and signature for forms",
+      "description": "The exact pixel size and file size an online form asks for, like 200 × 230 px and 20 to 50 KB.",
+      "keywords": "form application exam upload photo signature resize kb kilobytes exact size government job portal compress",
+      "file": "image/form-photo.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "heic-to-jpg",
+      "category": "image",
+      "name": "HEIC to JPG",
+      "description": "Turn iPhone HEIC photos into JPG, PNG or WebP, many at once.",
+      "keywords": "heic heif iphone photo convert jpg",
+      "file": "image/heic-to-jpg.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/heic",
+        "image/heif",
+        ".heic",
+        ".heif"
+      ]
+    },
+    {
+      "id": "remove-background",
+      "category": "image",
+      "name": "Remove background",
+      "description": "Cut the subject out of a photo and save it on a clear or coloured background.",
+      "keywords": "background remover cutout transparent png ai",
+      "file": "image/remove-background.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "screenshot-beautifier",
+      "category": "image",
+      "name": "Screenshot beautifier",
+      "description": "Put a screenshot on a background with padding, corners, shadow and a browser frame.",
+      "keywords": "screenshot mockup frame background beautify",
+      "file": "image/screenshot-beautifier.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "image-annotate",
+      "category": "image",
+      "name": "Annotate an image",
+      "description": "Arrows, boxes, text, highlights, blur and numbered steps on any picture.",
+      "keywords": "annotate markup arrow draw highlight screenshot",
+      "file": "image/image-annotate.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "gif-maker",
+      "category": "image",
+      "name": "GIF maker",
+      "description": "Make an animated GIF from images, with frame timing, size and looping.",
+      "keywords": "gif animation animated make frames",
+      "file": "image/gif-maker.js",
+      "libraries": [
+        "gifenc.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "svg-optimize",
+      "category": "image",
+      "name": "SVG optimizer",
+      "description": "Shrink SVG files by removing editor leftovers, with a before and after view.",
+      "keywords": "svg optimize minify clean svgo",
+      "file": "image/svg-optimize.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/svg+xml",
+        "text"
+      ]
+    },
+    {
+      "id": "image-to-svg",
+      "category": "image",
+      "name": "Image to SVG",
+      "description": "Trace a picture into vector shapes, with colour count and detail options.",
+      "keywords": "vectorize trace svg vector convert",
+      "file": "image/image-to-svg.js",
+      "libraries": [
+        "imagetracer.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "pdf-merge",
+      "category": "pdf",
+      "name": "Merge PDFs",
+      "description": "Join PDF files in the order you set.",
+      "keywords": "merge combine join pdf",
+      "file": "pdf/pdf-merge.js",
+      "libraries": [
+        "pdf-lib.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-compress",
+      "category": "pdf",
+      "name": "Compress PDF",
+      "description": "Make PDFs smaller: a tidy-up that keeps every word, or a stronger squeeze that redraws pages at the quality you pick.",
+      "keywords": "compress reduce shrink pdf size smaller optimize",
+      "file": "pdf/pdf-compress.js",
+      "libraries": [
+        "pdf-lib.min.js",
+        "pdf.worker.min.js",
+        "pdf.min.js",
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-split",
+      "category": "pdf",
+      "name": "Split PDF",
+      "description": "Pull out page ranges, or split every page or every N pages into separate files.",
+      "keywords": "split extract pages pdf separate",
+      "file": "pdf/pdf-split.js",
+      "libraries": [
+        "pdf-lib.min.js",
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-organize",
+      "category": "pdf",
+      "name": "Organise PDF pages",
+      "description": "See every page. Rotate, delete and drag pages into a new order.",
+      "keywords": "reorder rotate delete pages pdf organize",
+      "file": "pdf/pdf-organize.js",
+      "libraries": [
+        "pdf-lib.min.js",
+        "pdf.worker.min.js",
+        "pdf.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "doc-scanner",
+      "category": "pdf",
+      "name": "Scan to PDF",
+      "description": "Turn photos of paper into straight, clean pages: find the edges, fix the angle, sharpen the text, save as PDF.",
+      "keywords": "scan scanner document camera photo paper receipt straighten perspective crop pdf cam",
+      "file": "pdf/doc-scanner.js",
+      "libraries": [
+        "pdf-lib.min.js",
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "images-to-pdf",
+      "category": "pdf",
+      "name": "Images to PDF",
+      "description": "Put photos or scans into one PDF. Page size, margins, orientation and fit.",
+      "keywords": "jpg png to pdf convert scan photos",
+      "file": "pdf/images-to-pdf.js",
+      "libraries": [
+        "pdf-lib.min.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "pdf-to-images",
+      "category": "pdf",
+      "name": "PDF to images",
+      "description": "Save each page as PNG or JPEG at the resolution you pick.",
+      "keywords": "pdf to jpg png image convert pages",
+      "file": "pdf/pdf-to-images.js",
+      "libraries": [
+        "pdf.worker.min.js",
+        "pdf.min.js",
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-numbers",
+      "category": "pdf",
+      "name": "Add page numbers",
+      "description": "Number pages in any corner, with format, size and a starting number.",
+      "keywords": "page numbers pdf footer header",
+      "file": "pdf/pdf-numbers.js",
+      "libraries": [
+        "pdf-lib.min.js",
+        "pdf.worker.min.js",
+        "pdf.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-watermark",
+      "category": "pdf",
+      "name": "Watermark PDF",
+      "description": "Stamp text across pages: angle, size, opacity and colour.",
+      "keywords": "watermark stamp confidential draft pdf",
+      "file": "pdf/pdf-watermark.js",
+      "libraries": [
+        "pdf-lib.min.js",
+        "pdf.worker.min.js",
+        "pdf.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-metadata",
+      "category": "pdf",
+      "name": "PDF metadata",
+      "description": "See and edit title, author and other details, or clear them all.",
+      "keywords": "pdf metadata properties author title remove",
+      "file": "pdf/pdf-metadata.js",
+      "libraries": [
+        "pdf-lib.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-text",
+      "category": "pdf",
+      "name": "PDF to text",
+      "description": "Pull the text out of a PDF, page by page.",
+      "keywords": "pdf extract text copy",
+      "file": "pdf/pdf-text.js",
+      "libraries": [
+        "pdf.worker.min.js",
+        "pdf.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-sign",
+      "category": "pdf",
+      "name": "Sign a PDF",
+      "description": "Draw, type or upload your signature, place it on any page with the date, and save.",
+      "keywords": "sign signature esign pdf contract initials",
+      "file": "pdf/pdf-sign.js",
+      "libraries": [
+        "pdf-lib.min.js",
+        "pdf.worker.min.js",
+        "pdf.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-redact",
+      "category": "pdf",
+      "name": "Redact PDF",
+      "description": "Black out names, numbers and anything private for good. Find words, emails and phone numbers, or draw boxes.",
+      "keywords": "redact black out censor hide remove sensitive private confidential anonymise anonymize gdpr pdf",
+      "file": "pdf/pdf-redact.js",
+      "libraries": [
+        "pdf-lib.min.js",
+        "pdf.worker.min.js",
+        "pdf.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "pdf-forms",
+      "category": "pdf",
+      "name": "Fill PDF forms",
+      "description": "Type into a PDF's form fields, tick its boxes and save a filled or flattened copy.",
+      "keywords": "fill form fields pdf acroform checkbox",
+      "file": "pdf/pdf-forms.js",
+      "libraries": [
+        "pdf-lib.min.js",
+        "pdf.worker.min.js",
+        "pdf.min.js"
+      ],
+      "accepts": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "invoice-maker",
+      "category": "pdf",
+      "name": "Invoice maker",
+      "description": "Your details, line items, tax and notes, saved as a clean PDF. Kept in this browser for next time.",
+      "keywords": "invoice bill receipt quote estimate pdf",
+      "file": "pdf/invoice-maker.js",
+      "libraries": [
+        "pdf-lib.min.js"
+      ],
+      "accepts": []
+    },
+    {
+      "id": "calculator",
+      "category": "calc",
+      "name": "Calculator",
+      "description": "Scientific calculator that reads whole expressions, keeps history and remembers variables.",
+      "keywords": "calculator scientific math expression sin cos log",
+      "file": "calc/calculator.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "percentage",
+      "category": "calc",
+      "name": "Percentage calculator",
+      "description": "X% of Y, X is what % of Y, percent change, and increase or decrease by a percent.",
+      "keywords": "percent percentage change increase decrease",
+      "file": "calc/percentage.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "loan",
+      "category": "calc",
+      "name": "Loan and EMI",
+      "description": "Monthly payment, total interest and the full payment table, with extra payments.",
+      "keywords": "loan emi mortgage amortization payment interest",
+      "file": "calc/loan.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "compound-interest",
+      "category": "calc",
+      "name": "Compound interest",
+      "description": "How savings grow with a rate, compounding and monthly additions, year by year.",
+      "keywords": "compound interest savings investment growth",
+      "file": "calc/compound-interest.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "tip-split",
+      "category": "calc",
+      "name": "Tip and bill split",
+      "description": "Tip, tax and an even or uneven split between people.",
+      "keywords": "tip split bill restaurant share",
+      "file": "calc/tip-split.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "discount-tax",
+      "category": "calc",
+      "name": "Discount, tax and margin",
+      "description": "Sale prices, sales tax or VAT in and out, margin and markup.",
+      "keywords": "discount sale tax vat gst margin markup profit",
+      "file": "calc/discount-tax.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "bmi",
+      "category": "calc",
+      "name": "BMI and calories",
+      "description": "Body mass index, resting energy and daily calories, metric or imperial.",
+      "keywords": "bmi bmr tdee calories health weight",
+      "file": "calc/bmi.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "age",
+      "category": "calc",
+      "name": "Age calculator",
+      "description": "Exact age in years, months and days, and the next birthday.",
+      "keywords": "age birthday born how old",
+      "file": "calc/age.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "date-calc",
+      "category": "calc",
+      "name": "Date calculator",
+      "description": "Days between dates, add or take away time, and count working days.",
+      "keywords": "date difference days between add business days",
+      "file": "calc/date-calc.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "aspect-ratio",
+      "category": "calc",
+      "name": "Aspect ratio",
+      "description": "Keep a ratio while you change width or height. Common ratios built in.",
+      "keywords": "aspect ratio resize 16:9 dimensions",
+      "file": "calc/aspect-ratio.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "weighted-average",
+      "category": "calc",
+      "name": "Average and grades",
+      "description": "Mean, median, mode, weighted average and grade point average.",
+      "keywords": "average mean median mode weighted gpa grade statistics",
+      "file": "calc/weighted-average.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "pay-converter",
+      "category": "calc",
+      "name": "Pay converter",
+      "description": "Hourly, daily, weekly, monthly and yearly pay, from any one of them.",
+      "keywords": "salary hourly wage annual pay",
+      "file": "calc/pay-converter.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "fuel-cost",
+      "category": "calc",
+      "name": "Trip fuel cost",
+      "description": "Fuel used and cost for a trip, in km or miles, per person if shared.",
+      "keywords": "fuel gas petrol trip cost mileage mpg",
+      "file": "calc/fuel-cost.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "group-expenses",
+      "category": "calc",
+      "name": "Group expenses",
+      "description": "Who paid what on a trip or a night out, and the fewest payments to settle up.",
+      "keywords": "split expenses splitwise group trip owe settle",
+      "file": "calc/group-expenses.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "meeting-cost",
+      "category": "calc",
+      "name": "Meeting cost",
+      "description": "What a meeting costs while it runs, from who is in it and their pay.",
+      "keywords": "meeting cost timer salary",
+      "file": "calc/meeting-cost.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "units",
+      "category": "convert",
+      "name": "Unit converter",
+      "description": "Length, weight, temperature, volume, area, speed, time, data, energy, pressure, angle and more.",
+      "keywords": "unit convert length weight temperature volume metric imperial",
+      "file": "convert/units.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "timezones",
+      "category": "convert",
+      "name": "Time zones",
+      "description": "Line up a time across cities, and keep a small world clock.",
+      "keywords": "time zone convert world clock utc",
+      "file": "convert/timezones.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "roman",
+      "category": "convert",
+      "name": "Roman numerals",
+      "description": "Numbers to Roman numerals and back, with the working shown.",
+      "keywords": "roman numerals convert",
+      "file": "convert/roman.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "number-words",
+      "category": "convert",
+      "name": "Number to words",
+      "description": "Write numbers out in words, for cheques and documents, with currency.",
+      "keywords": "number to words spell cheque check amount",
+      "file": "convert/number-words.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "css-units",
+      "category": "convert",
+      "name": "CSS units",
+      "description": "Convert px, rem, em, pt, vw and vh with your own base size.",
+      "keywords": "px rem em pt vw css convert",
+      "file": "convert/css-units.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "cooking",
+      "category": "convert",
+      "name": "Kitchen converter",
+      "description": "Cups, spoons, grams and ounces for common ingredients, and oven temperatures.",
+      "keywords": "cooking baking cups grams ounces recipe oven",
+      "file": "convert/cooking.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "password-generator",
+      "category": "security",
+      "name": "Password generator",
+      "description": "Random passwords or word passphrases, with every rule you need and strength shown.",
+      "keywords": "password generator random passphrase secure",
+      "file": "security/password-generator.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "password-strength",
+      "category": "security",
+      "name": "Password strength",
+      "description": "How long a password would hold up, what weakens it, and how to fix it. Never stored.",
+      "keywords": "password strength checker test entropy",
+      "file": "security/password-strength.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "encrypt",
+      "category": "security",
+      "name": "Encrypt and decrypt",
+      "description": "Lock text or files with a password using AES-256. Only the password opens them.",
+      "keywords": "encrypt decrypt aes password secret file",
+      "file": "security/encrypt.js",
+      "libraries": [],
+      "accepts": [
+        "text",
+        "*/*"
+      ]
+    },
+    {
+      "id": "qr-generator",
+      "category": "security",
+      "name": "QR code maker",
+      "description": "QR codes for links, Wi-Fi, contacts, email, SMS and text. Colours, size, PNG or SVG.",
+      "keywords": "qr code generator wifi vcard",
+      "file": "security/qr-generator.js",
+      "libraries": [
+        "qrcode.js"
+      ],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "qr-reader",
+      "category": "security",
+      "name": "QR code reader",
+      "description": "Read QR codes from an image, a paste or your camera.",
+      "keywords": "qr scan read decode camera",
+      "file": "security/qr-reader.js",
+      "libraries": [
+        "jsQR.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "barcode",
+      "category": "security",
+      "name": "Barcode maker",
+      "description": "Code 128, EAN-13, UPC, Code 39, ITF and more, as PNG or SVG.",
+      "keywords": "barcode ean upc code128 generator",
+      "file": "security/barcode.js",
+      "libraries": [
+        "JsBarcode.all.min.js",
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "random",
+      "category": "security",
+      "name": "Random picker",
+      "description": "Random numbers, picks from a list, shuffles, coin flips, dice and teams.",
+      "keywords": "random number generator pick shuffle dice coin team",
+      "file": "security/random.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "totp",
+      "category": "security",
+      "name": "2FA code generator",
+      "description": "Make the six-digit sign-in codes from a 2FA secret key, on this machine.",
+      "keywords": "totp 2fa authenticator otp code",
+      "file": "security/totp.js",
+      "libraries": [
+        "qrcode.js"
+      ],
+      "accepts": []
+    },
+    {
+      "id": "key-generator",
+      "category": "security",
+      "name": "Key and token maker",
+      "description": "SSH key pairs, API tokens and random secrets, made on this machine.",
+      "keywords": "ssh key pair rsa ed25519 api token secret generate",
+      "file": "security/key-generator.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "hide-message",
+      "category": "security",
+      "name": "Hide a message in an image",
+      "description": "Tuck a text message inside a picture, or read one back out. Password optional.",
+      "keywords": "steganography hidden message secret image",
+      "file": "security/hide-message.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "spin-wheel",
+      "category": "security",
+      "name": "Spin the wheel",
+      "description": "A wheel of names or options that spins to a fair random pick.",
+      "keywords": "wheel spinner random picker names prize",
+      "file": "security/spin-wheel.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "color-converter",
+      "category": "color",
+      "name": "Colour converter",
+      "description": "HEX, RGB, HSL, HWB, CMYK, LAB and OKLCH, with a picker and screen eyedropper.",
+      "keywords": "color convert hex rgb hsl cmyk oklch picker",
+      "file": "color/color-converter.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "contrast",
+      "category": "color",
+      "name": "Contrast checker",
+      "description": "WCAG contrast for text and background, with the nearest passing colour.",
+      "keywords": "contrast wcag accessibility a11y color check",
+      "file": "color/contrast.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "palette",
+      "category": "color",
+      "name": "Palette generator",
+      "description": "Colour harmonies, tints and shades, exported as CSS, JSON or Tailwind config.",
+      "keywords": "palette color scheme harmony tints shades generate",
+      "file": "color/palette.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "gradient",
+      "category": "color",
+      "name": "CSS gradient builder",
+      "description": "Linear, radial and conic gradients with stops you place, and the CSS.",
+      "keywords": "gradient css linear radial generator",
+      "file": "color/gradient.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "shadow",
+      "category": "color",
+      "name": "CSS shadow builder",
+      "description": "Layered box shadows with live preview and the CSS.",
+      "keywords": "box shadow css generator",
+      "file": "color/shadow.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "colorblind",
+      "category": "color",
+      "name": "Colour blindness view",
+      "description": "See an image or palette as people with colour vision deficiency see it.",
+      "keywords": "color blind simulator protanopia deuteranopia tritanopia",
+      "file": "color/colorblind.js",
+      "libraries": [],
+      "accepts": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "css-clamp",
+      "category": "color",
+      "name": "Fluid size maker",
+      "description": "CSS clamp() values that scale smoothly between two screen widths.",
+      "keywords": "clamp fluid typography responsive css",
+      "file": "color/css-clamp.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "stopwatch",
+      "category": "time",
+      "name": "Stopwatch",
+      "description": "Laps and splits to the hundredth, exportable as CSV.",
+      "keywords": "stopwatch lap timer",
+      "file": "time/stopwatch.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "timer",
+      "category": "time",
+      "name": "Timers",
+      "description": "Several countdowns at once, with names, presets and a sound.",
+      "keywords": "timer countdown alarm kitchen",
+      "file": "time/timer.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "pomodoro",
+      "category": "time",
+      "name": "Focus timer",
+      "description": "Work and break cycles with lengths you set, and a log of today.",
+      "keywords": "pomodoro focus work break productivity",
+      "file": "time/pomodoro.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "countdown",
+      "category": "time",
+      "name": "Days until",
+      "description": "How long until a date, in days, hours and working days.",
+      "keywords": "countdown days until event date",
+      "file": "time/countdown.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "notes",
+      "category": "time",
+      "name": "Notes",
+      "description": "Quick notes kept in this browser, searchable, saved as text.",
+      "keywords": "notes notepad scratchpad memo",
+      "file": "time/notes.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "checklist",
+      "category": "time",
+      "name": "Checklist",
+      "description": "Lists you tick off, kept in this browser.",
+      "keywords": "todo checklist tasks list",
+      "file": "time/checklist.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "typing-test",
+      "category": "time",
+      "name": "Typing speed test",
+      "description": "Words per minute and accuracy, over 30 seconds to 5 minutes.",
+      "keywords": "typing speed test wpm keyboard",
+      "file": "time/typing-test.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "flashcards",
+      "category": "time",
+      "name": "Flashcards",
+      "description": "Make decks, study with spaced repetition, and keep your progress in this browser.",
+      "keywords": "flashcards study anki spaced repetition learn",
+      "file": "time/flashcards.js",
+      "libraries": [],
+      "accepts": [
+        "text"
+      ]
+    },
+    {
+      "id": "kanban",
+      "category": "time",
+      "name": "Kanban board",
+      "description": "Columns and cards for your own work, dragged around and saved in this browser.",
+      "keywords": "kanban board tasks trello columns",
+      "file": "time/kanban.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "audio-recorder",
+      "category": "media",
+      "name": "Voice recorder",
+      "description": "Record from your microphone and save as WebM or WAV.",
+      "keywords": "audio voice recorder microphone record",
+      "file": "media/audio-recorder.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "screen-recorder",
+      "category": "media",
+      "name": "Screen recorder",
+      "description": "Record a screen, window or tab, with or without your mic.",
+      "keywords": "screen recorder capture record video",
+      "file": "media/screen-recorder.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "audio-trim",
+      "category": "media",
+      "name": "Audio trimmer",
+      "description": "Cut a clip from an audio file, fade it, and save as WAV.",
+      "keywords": "audio trim cut mp3 wav clip",
+      "file": "media/audio-trim.js",
+      "libraries": [],
+      "accepts": [
+        "audio/*"
+      ]
+    },
+    {
+      "id": "video-frames",
+      "category": "media",
+      "name": "Video frame grabber",
+      "description": "Step through a video and save any frame as an image.",
+      "keywords": "video frame screenshot still capture",
+      "file": "media/video-frames.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "video/*"
+      ]
+    },
+    {
+      "id": "tone-generator",
+      "category": "media",
+      "name": "Tone generator",
+      "description": "Pure tones and sweeps at any frequency and wave shape.",
+      "keywords": "tone frequency hz sine sound test",
+      "file": "media/tone-generator.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "metronome",
+      "category": "media",
+      "name": "Metronome",
+      "description": "Tempo, beats per bar, accents and tap tempo.",
+      "keywords": "metronome bpm tempo music",
+      "file": "media/metronome.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "noise",
+      "category": "media",
+      "name": "Background noise",
+      "description": "White, pink and brown noise for focus or sleep, with a timer.",
+      "keywords": "white noise pink brown sleep focus",
+      "file": "media/noise.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "camera-check",
+      "category": "media",
+      "name": "Camera and mic check",
+      "description": "See your camera and mic levels before a call. Take a still if you like.",
+      "keywords": "webcam camera microphone test check",
+      "file": "media/camera-check.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "video-trim",
+      "category": "media",
+      "name": "Video trimmer",
+      "description": "Cut a part out of a video and save it as MP4 or WebM.",
+      "keywords": "video trim cut clip mp4",
+      "file": "media/video-trim.js",
+      "libraries": [],
+      "accepts": [
+        "video/*"
+      ]
+    },
+    {
+      "id": "video-compress",
+      "category": "media",
+      "name": "Compress video",
+      "description": "Make a video smaller by target size or quality. Slower than a desktop app, but private.",
+      "keywords": "video compress reduce size mp4 shrink",
+      "file": "media/video-compress.js",
+      "libraries": [],
+      "accepts": [
+        "video/*"
+      ]
+    },
+    {
+      "id": "video-to-gif",
+      "category": "media",
+      "name": "Video to GIF",
+      "description": "Turn a clip of a video into an animated GIF.",
+      "keywords": "video gif convert animated",
+      "file": "media/video-to-gif.js",
+      "libraries": [],
+      "accepts": [
+        "video/*"
+      ]
+    },
+    {
+      "id": "extract-audio",
+      "category": "media",
+      "name": "Extract audio",
+      "description": "Save the sound from a video as MP3, WAV or M4A.",
+      "keywords": "extract audio from video mp3 sound",
+      "file": "media/extract-audio.js",
+      "libraries": [],
+      "accepts": [
+        "video/*"
+      ]
+    },
+    {
+      "id": "audio-convert",
+      "category": "media",
+      "name": "Audio converter",
+      "description": "Convert audio between MP3, WAV, OGG and M4A, with bitrate and channel options.",
+      "keywords": "audio convert mp3 wav ogg m4a flac",
+      "file": "media/audio-convert.js",
+      "libraries": [],
+      "accepts": [
+        "audio/*"
+      ]
+    },
+    {
+      "id": "screen-test",
+      "category": "media",
+      "name": "Screen test",
+      "description": "Full-screen colours for dead pixels, gradients for banding, and a uniformity check.",
+      "keywords": "dead pixel screen display monitor test",
+      "file": "media/screen-test.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "speaker-test",
+      "category": "media",
+      "name": "Speaker test",
+      "description": "Left, right and stereo checks, and frequency sweeps for speakers and headphones.",
+      "keywords": "speaker headphone left right stereo test",
+      "file": "media/speaker-test.js",
+      "libraries": [],
+      "accepts": []
+    },
+    {
+      "id": "zip",
+      "category": "files",
+      "name": "Zip and unzip",
+      "description": "Make a zip from files, or open a zip and save what is inside.",
+      "keywords": "zip unzip compress archive extract",
+      "file": "files/zip.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "*/*"
+      ]
+    },
+    {
+      "id": "file-info",
+      "category": "files",
+      "name": "File inspector",
+      "description": "What a file really is, from its first bytes, plus size, dates and checksums.",
+      "keywords": "file type mime magic bytes detect hex",
+      "file": "files/file-info.js",
+      "libraries": [
+        "spark-md5.min.js"
+      ],
+      "accepts": [
+        "*/*"
+      ]
+    },
+    {
+      "id": "batch-rename",
+      "category": "files",
+      "name": "Batch rename",
+      "description": "Rename many files with patterns, numbers and find and replace, saved as a zip.",
+      "keywords": "rename files batch bulk",
+      "file": "files/batch-rename.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "*/*"
+      ]
+    },
+    {
+      "id": "file-split",
+      "category": "files",
+      "name": "Split a text file",
+      "description": "Cut a large text or CSV file into parts by lines or size, keeping the header.",
+      "keywords": "split large csv text file lines",
+      "file": "files/file-split.js",
+      "libraries": [
+        "fflate.min.js"
+      ],
+      "accepts": [
+        "text",
+        "text/csv"
+      ]
+    }
+  ]
+}
