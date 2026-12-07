@@ -966,6 +966,8 @@ export function Home({ onGenerate }: HomeProps) {
           {' · '}
           <a href="/content/pricing.html" target="_blank" rel="noreferrer">定价</a>
           {' · '}
+          <a href="/chinese-tools/">随手工坊</a>
+          {' · '}
           <a href="/legal/terms.html" target="_blank" rel="noreferrer">用户协议</a>
           {' · '}
           <a href="/legal/privacy.html" target="_blank" rel="noreferrer">隐私政策</a>
