@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-07T12:00:16.844Z",
+  "capturedAt": "2026-12-27T11:50:55.725Z",
   "sourceUrl": "https://toolkitty.pages.dev/js/registry.js",
-  "sourceSha256": "e8dca6781b834849743a28cb71dd6d7a501ad0ec66108c1a0142e98e23924ddb",
+  "sourceSha256": "0a75aaaff200144d8aaa7eb9f7c0c8aee244417fa928c354fd816c2277965cf1",
   "total": 151,
   "counts": {
     "text": 17,
@@ -964,7 +964,9 @@
       "keywords": "merge combine join pdf",
       "file": "pdf/pdf-merge.js",
       "libraries": [
-        "pdf-lib.min.js"
+        "pdf-lib.min.js",
+        "pdf.worker.min.js",
+        "pdf.min.js"
       ],
       "accepts": [
         "application/pdf"
@@ -996,7 +998,9 @@
       "file": "pdf/pdf-split.js",
       "libraries": [
         "pdf-lib.min.js",
-        "fflate.min.js"
+        "fflate.min.js",
+        "pdf.worker.min.js",
+        "pdf.min.js"
       ],
       "accepts": [
         "application/pdf"
