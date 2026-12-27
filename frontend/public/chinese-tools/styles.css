@@ -88,3 +88,12 @@ button.primary:hover { background: var(--accent-strong); }
 footer { display: flex; justify-content: space-between; gap: 16px; padding: 22px clamp(18px, 4vw, 56px); border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 footer a { color: var(--accent-strong); }
 @media (max-width: 640px) { main { padding-top: 34px; } .site-header { padding-inline: 16px; } .back-link { font-size: 12px; } footer { flex-direction: column; } }
+.filters button[aria-pressed="true"] { background: var(--ink); color: white; border-color: var(--ink); }
+.tool-card-wrap { position: relative; min-width: 0; }
+.tool-card-wrap .tool-card { height: 100%; padding-right: 42px; }
+.favorite { position: absolute; top: 16px; right: 13px; padding: 4px 8px; font-size: 19px; color: var(--accent-strong); }
+.field input[type="file"] { display: block; width: 100%; padding: 10px 0; }
+.file-list { list-style: none; padding: 0; }
+.file-list li { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
+.file-list li span { flex: 1; min-width: 100px; overflow-wrap: anywhere; }
+.workbench small { color: var(--muted); line-height: 1.6; }
