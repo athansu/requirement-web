@@ -5,6 +5,8 @@
     { id: 'word-counter', name: '字数统计', icon: '字', category: '文本', desc: '统计中英文字数、词数、句子、段落、阅读时间与高频词。', keys: '字数 词数 字符 阅读时间 高频词 text word counter' },
     { id: 'case-converter', name: '英文大小写转换', icon: 'Aa', category: '文本', desc: '在大写、小写、标题、句首、驼峰、蛇形和短横线格式间转换。', keys: '大小写 驼峰 snake kebab title camel case' },
     { id: 'json-formatter', name: 'JSON 格式化', icon: '{}', category: '开发', desc: '格式化、压缩、校验 JSON，并可按键名排序。', keys: 'json 格式化 压缩 校验 sort minify formatter' },
+    { id: 'json-diff', name: 'JSON 对比', icon: '≠', category: '开发', desc: '忽略对象键顺序，按路径列出新增、删除和修改的值。', keys: 'json diff compare 比较 差异' },
+    { id: 'json-csv', name: 'JSON 与 CSV 互转', icon: 'CSV', category: '数据', desc: '转换表格与 JSON，支持自定义分隔符、表头和嵌套字段。', keys: 'json csv 表格 转换 tsv excel' },
     { id: 'base64', name: 'Base64 编解码', icon: '64', category: '开发', desc: '以 UTF-8 安全地编码或解码文本，支持 URL 安全格式。', keys: 'base64 编码 解码 utf8 url safe' },
     { id: 'url-tools', name: 'URL 编解码与解析', icon: '://', category: '开发', desc: '编码、解码文本，或拆解网址的协议、主机、路径与查询参数。', keys: 'url encode decode query parse 参数 网址' },
     { id: 'timestamp', name: '时间戳转换', icon: '时', category: '开发', desc: 'Unix 秒/毫秒时间戳与本地、UTC 时间互转。', keys: '时间戳 unix epoch date utc 毫秒 秒' },
@@ -14,8 +16,8 @@
     { id: 'number-base', name: '进制转换', icon: '2→16', category: '开发', desc: '支持 2–36 进制整数互转，不丢失大整数精度。', keys: '进制 二进制 十六进制 八进制 number base hex' },
     { id: 'hash', name: '哈希生成', icon: '#', category: '开发', desc: '计算文本或文件的 SHA-1、SHA-256、SHA-384、SHA-512，并比较校验值。', keys: '哈希 摘要 校验和 sha checksum hash' },
     { id: 'percentage', name: '百分比计算器', icon: '%', category: '计算', desc: '计算百分数、占比、变化率，以及按百分比增加或减少。', keys: '百分比 百分数 增长率 比例 percentage' },
-    { id: 'pdf-merge', name: 'PDF 合并', icon: 'PDF', category: 'PDF', desc: '调整多个 PDF 的顺序并合并，直接下载结果。', keys: 'pdf 合并 拼接 merge combine' },
-    { id: 'pdf-split', name: 'PDF 拆分', icon: 'PDF', category: 'PDF', desc: '提取指定页码范围，或每 N 页拆分并下载 ZIP。', keys: 'pdf 拆分 提取 页码 split extract' },
+    { id: 'pdf-merge', name: 'PDF 合并', icon: 'PDF', category: 'PDF', desc: '混合合并 PDF 和 JPG、PNG 图片，调整顺序、纸张与边距。', keys: 'pdf 合并 拼接 merge combine' },
+    { id: 'pdf-split', name: 'PDF 拆分', icon: 'PDF', category: 'PDF', desc: '按页码、份数或体积拆分，预览计划并自定义文件名。', keys: 'pdf 拆分 提取 页码 split extract' },
   ];
 
   const app = document.getElementById('app');
